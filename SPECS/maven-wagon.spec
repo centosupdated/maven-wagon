@@ -2,7 +2,7 @@
 
 Name:           maven-wagon
 Version:        3.4.2
-Release:        6%{?dist}
+Release:        7%{?dist}
 Summary:        Tools to manage artifacts and deployment
 License:        ASL 2.0
 URL:            https://maven.apache.org/wagon
@@ -95,6 +95,9 @@ following providers:
 %doc DEPENDENCIES
 
 %changelog
+* Mon Jan 30 2023 Mikolaj Izdebski <mizdebsk@redhat.com> - 3.4.2-7
+- Rebuild to regenerate auto-requires
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 3.4.2-6
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
